@@ -1,1 +1,1 @@
-![](http://snubbyfest.000webhostapp.com/virgel.php?N=4&U=1&D=.45&W=230&V=850&id=45+ACP+FMJ)
+[The all fall to hardball:](http://snubbyfest.000webhostapp.com/virgel.php?N=4&U=1&D=.45&W=230&V=850&id=45+ACP+FMJ)
