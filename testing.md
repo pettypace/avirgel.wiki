@@ -1,1 +1,3 @@
-![](https://snubbyfest.000webhostapp.com/SSS/45_hardball.png)[The all fall to hardball:](http://snubbyfest.000webhostapp.com/virgel.php?N=4&U=1&D=.45&W=230&V=850&id=45+ACP+FMJ)
+# They All Fall to Hardball
+
+![VIRGEL screenshot 45 acp fmj](https://snubbyfest.000webhostapp.com/SSS/45_hardball.png)
