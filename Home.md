@@ -1,4 +1,4 @@
-# Welcome to the avirgel wiki!
+# VIRGEL Isn't Really GELLO
 
 
-![](https://snubbyfest.000webhostapp.com/VIRGEL-9mm%20Luger%20FMJ.png)
+
