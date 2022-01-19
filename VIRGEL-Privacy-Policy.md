@@ -1,1 +1,1 @@
-VIRGEL collects absolutely no information about the user or the user's device!
+# VIRGEL collects absolutely no information about the user or the user's device!
